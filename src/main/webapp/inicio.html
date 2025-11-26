@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>BANCO</title>
+</head>
+<body>
+	<form onsubmit="return false">
+		<label>Ingresar dineror: <input type="number"
+			name="dineroIngresar" id="dineroAIngresar" min="1"></label> <br>
+		<button type="button" onclick="IngresarDinero()" id="botonIngresar">INGRESAR
+			DINERO</button>
+		<br> <label>Retirar dinero: <input type="number"
+			name="dineroRetirar" id="dineroARetirar" min="1">
+		</label> <br>
+		<button type="button" onclick="RetirarDinero()" id="botonRetirar">RETIRAR
+			DINERO</button>
+		<br> <label>INVERTIR: <input type="number"
+			name="dineroInvertir" id="invertir" min="1"></label> <br>
+		<button type="button" onclick="EnviarInversion()" id="boton">ENVIAR
+			INVERSION</button>
+
+		<p id="saldo">SALDO USUARIO: 4000</p>
+
+		<ol>
+			<li id="inversion">Inversion</li>
+			<li>Consulta de invertir 50€</li>
+			<li>Cambio de divisa a dólares</li>
+			<li>Ingreso de 30€</li>
+			<li>Retirada de 52$</li>
+
+
+		</ol>
+
+
+	</form>
+	<script type="text/javascript" src="java.js"></script>
+</body>
+</html>
